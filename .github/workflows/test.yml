@@ -12,5 +12,6 @@ jobs:
     name: test
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
       - name: Verify repository fixture
         run: test -f README.md
